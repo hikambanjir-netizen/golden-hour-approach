@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Golden Hour Approach — a flight game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="hud">
+    <div class="hud-box" id="hud-left">
+      <div class="hud-row"><span class="hud-label">ALT</span><span id="hud-alt">0</span><span class="hud-unit">ft</span></div>
+      <div class="hud-row"><span class="hud-label">VSI</span><span id="hud-vsi">0</span><span class="hud-unit">fpm</span></div>
+      <div class="hud-row"><span class="hud-label">SPD</span><span id="hud-spd">0</span><span class="hud-unit">kt</span></div>
+    </div>
+    <div class="hud-box" id="hud-compass"><span id="hud-hdg">360</span><span class="hud-unit">&deg;</span><div id="hud-compass-tape"></div></div>
+    <div class="hud-box" id="hud-right">
+      <div class="hud-row"><span class="hud-label">THR</span><div id="hud-thr-bar"><div id="hud-thr-fill"></div></div><span id="hud-thr">0%</span></div>
+      <div class="hud-row"><span class="hud-label">RINGS</span><span id="hud-rings">0 / 8</span></div>
+      <div class="hud-row"><span class="hud-label">SCORE</span><span id="hud-score">0</span></div>
+    </div>
+    <div id="hud-msg"></div>
+    <div id="hud-gear">GEAR DOWN</div>
+  </div>
+  <div id="overlay">
+    <h1>GOLDEN HOUR<br>APPROACH</h1>
+    <p class="tag">Fly the valley at sunset. Thread the eight golden rings,<br>then bring her down on runway 36 before the light goes.</p>
+    <div class="controls">
+      <div><b>↑ / ↓</b> pitch &nbsp; <b>← / →</b> bank &amp; turn</div>
+      <div><b>W / S</b> throttle &nbsp; <b>G</b> gear &nbsp; <b>C</b> camera &nbsp; <b>Mouse</b> steer</div>
+      <div><b>P</b> pause &nbsp; <b>R</b> restart &nbsp; <b>M</b> sound</div>
+    </div>
+    <button id="fly-btn">TAKE OFF</button>
+    <p class="fine">A tiny prop plane, a river valley, one runway, eight rings, one sunset.<br>All art and sound made in code — no downloads, no network.</p>
+  </div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
